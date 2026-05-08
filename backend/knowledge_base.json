@@ -1,0 +1,26 @@
+{
+  "profile": {
+    "name": "Gersson Ortiz Riveros",
+    "role": "Ingeniero Electrónico & AI Architect",
+    "location": "Lima, Perú",
+    "email": "gortizri19@gmail.com",
+    "linkedin": "https://linkedin.com/in/gersson-ortiz-riveros-23a429239",
+    "bio": "Ingeniero apasionado por la fusión de Hardware y Software. Especialista en crear sistemas autónomos, diseñar PCBs complejos y desarrollar arquitecturas de IA escalables."
+  },
+  "skills": {
+    "frontend": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Three.js"],
+    "backend": ["Python", "FastAPI", "Node.js", "PostgreSQL", "Supabase"],
+    "ai": ["TensorFlow", "PyTorch", "Ollama", "LangChain", "RAG Systems", "Computer Vision"],
+    "hardware": ["PCB Design (Altium/KiCad)", "IoT", "Embedded Systems", "Arduino", "ESP32"]
+  },
+  "projects": [
+    {
+      "name": "Venory Core",
+      "description": "Arquitectura de IA autónoma capaz de razonar y mantener memoria a largo plazo. Integrada actualmente en este portafolio."
+    },
+    {
+      "name": "Trolley Dog Dashboard",
+      "description": "Sistema industrial de monitoreo en tiempo real con detección de anomalías y visualización 3D."
+    }
+  ]
+}
